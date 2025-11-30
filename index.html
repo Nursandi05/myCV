@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Muhammad Nursandi</title>
+    <meta name="description" content="Personal portfolio website of John Doe, Web Developer">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="slider.css">
+    <!-- Security measures -->
+    <style>
+        /* Prevent image dragging */
+        img {
+            -webkit-user-drag: none;
+            -khtml-user-drag: none;
+            -moz-user-drag: none;
+            -o-user-drag: none;
+            user-drag: none;
+            pointer-events: none;
+        }
+
+        /* Prevent text selection, but allow for interactive elements */
+        body {
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+
+        /* Allow interactions for slider controls */
+        .slider-btn,
+        .slider-indicator {
+            pointer-events: auto !important;
+            -webkit-user-select: auto !important;
+            -moz-user-select: auto !important;
+            -ms-user-select: auto !important;
+            user-select: auto !important;
+        }
+    </style>
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <h1 class="logo">Muhammad Nursandi</h1>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#experience">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#certified-training">Certified Training</a></li>
+                    <li><a href="#organizational-experience">Org Experience</a></li>
+                </ul>
+            </nav>
+            <!-- Dark/Light Mode Toggle -->
+            <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark/light mode">
+                <span class="sun-icon">☀️</span>
+                <span class="moon-icon">🌙</span>
+            </button>
+
+            <div class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="profile-img">
+                        <img src="assets/images/profil.png" alt="Muhammad Nursandi Profile Picture">
+                    </div>
+                    <div class="about-text">
+                        <p>Hello! I'm Muhammad Nursandi, a Information Technology student at Sari Mulia
+                            University with a strong foundation in computer and network engineering. Skilled in hardware
+                            maintenance, software installation, networking, and IoT systems, with hands-on experience in
+                            innovative technology projects.</p>
+                        <p>Dedicated to leveraging technology to solve real-world problems and drive digital transformation
+                            through creative and impactful solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section">
+            <div class="container">
+                <h2 class="section-title">Education</h2>
+                <div class="education-container">
+                    <div class="education-item">
+                        <h3>Sari Mulia University</h3>
+                        <span class="institution">Information Technology</span>
+                        <span class="date">2023 - Ongoing</span>
+                        <p>Student of the Information Technology program at Sari Mulia University, with a deep interest in digital innovation. His main focus areas include transformative technologies such as the Internet of Things (IoT), Machine Learning, and Artificial Intelligence (AI).
+         He has experience in designing technological solutions through the Student Creativity Program in Creative Initiatives (PKM-KC) with the project titled "Development of an IoT-Based Unmanned Surface Vehicle Garbage Collector Using Computer Vision to Minimize River Surface Waste." He is dedicated to exploring and leveraging the potential of these technologies to create real-world solutions and drive new opportunities.</p>
+                    </div>
+                    <div class="education-item">
+                        <h3>SMK Negeri 1 Sungai Tabuk</h3>
+                        <span class="institution">Technical Computer and Network Engineering</span>
+                        <span class="date">2020 - 2023</span>
+                        <p>Graduated with good standing from SMKN 1 Sungai Tabuk and skilled in assembling and repairing PCs/laptops,
+         installing operating systems and software, analyzing and troubleshooting hardware issues, network setup, CCTV system configuration, and proficient in Microsoft Office for administrative and technical documentation tasks.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="experience" class="section">
+            <div class="container">
+                <h2 class="section-title">Skills</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Microsoft Office</h3>
+                            <span class="company"></span>
+                            <span class="date"></span>
+                            <p>Proficient in using Microsoft Word, Excel, and PowerPoint, including data processing, professional report creation, and interactive presentations to support administrative and documentation tasks.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Hardware & Operating Systems Troubleshooting</h3>
+                            <span class="company"></span>
+                            <span class="date"></span>
+                            <p>Skilled in diagnosing and resolving hardware issues, as well as installing, configuring, and maintaining operating systems to ensure reliable performance.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Internet of Things (IoT)</h3>
+                            <span class="company"></span>
+                            <span class="date"></span>
+                            <p>Knowledgeable in IoT concepts and implementation, including device integration with sensors and microcontrollers, to develop innovative solutions that enhance efficiency and automation across multiple fields.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/images/cobit.png" alt="Research on IT Governance Evaluation Using the COBIT 5 Framework">
+                        </div>
+                        <div class="project-info">
+                            <h3>Research on IT Governance Evaluation Using the COBIT 5 Framework</h3>
+                            <p>April 2025, published in the National Journal of Computing and Information Technology (JNKTI), Vol. 8 No. 2, under the title "IT Governance Analysis in Banking Using COBIT 5 on EDM04, APO09, and DSS01."</p>
+                            <div class="project-tech">
+                                <span class="tech">Framework</span>
+                                <span class="tech">COBIT 5</span>
+                                <span class="tech">EDM04</span>
+                                <span class="tech">APO09</span>
+                                <span class="tech">DSS01</span>
+                            </div>
+                            <a href="pages/project_cobit.html" class="btn">View Project</a>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/images/sertif_pkm.png" alt="Program Kreativitas Mahasiswa – Karsa Cipta (PKM-KC) 2024">
+                        </div>
+                        <div class="project-info">
+                            <h3>Program Kreativitas Mahasiswa – Karsa Cipta (PKM-KC) 2024</h3>
+                            <p>Successfully funded under the Student Creativity Program organized by the Directorate General of Higher Education, Research, and Technology (Ditjen Diktiristek) through the Directorate of Learning and Student Affairs (Belmawa) from April to August 2024. The project, titled "Development of an IoT-Based Unmanned Surface Vehicle Garbage Collector Using Computer Vision to Minimize River Surface Waste," focuses on environmental innovation through smart technology.</p>
+                            <div class="project-tech">
+                                <span class="tech">PKM-KC</span>
+                                <span class="tech">Belmawa</span>
+                                <span class="tech">Ditjen Diktiristek</span>
+                                <span class="tech">Internet of Things</span>
+                                <span class="tech">USV</span>
+                                <span class="tech">Computer Vision</span>
+                            </div>
+                            <a href="pages/project_pkm_kc.html" class="btn">View Project</a>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="" alt="SmartSchedule App">
+                        </div>
+                        <div class="project-info">
+                            <h3>SmartSchedule App</h3>
+                            <p>A cross-platform productivity application combining a to-do list, daily journal, and schedule reminder in one place. Built with Flutter and Firebase, SmartSchedule supports Google login, cloud synchronization, and local notifications to help users efficiently manage their daily activities.</p>
+                            <div class="project-tech">
+                                <span class="tech">Flutter</span>
+                                <span class="tech">Firebase</span>
+                                <span class="tech">Website</span>
+                                <span class="tech">Mobile</span>
+                            </div>
+                            <a href="pages/project_smartschedule.html" class="btn">View Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certified Training Section -->
+        <section id="certified-training" class="section">
+            <div class="container">
+                <h2 class="section-title">Certified Training</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/images/sertif_operator.png" alt="Certified Intermediate Computer Operator Certificate">
+                        </div>
+                        <div class="project-info">
+                            <h3>Certified Intermediate Computer Operator</h3>
+                            <p>Provider: KOMINFO</p>
+                            <p>Year: 2024</p>
+                            <p>Vocatioinal School Graduate Academy Digital Talent Scholarship 2024</p>
+                            <div class="project-tech">
+                                <span class="tech">Certification</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/images/sertif_mobilejunior.png" alt="Certified Mobile Junior Developer Certificate">
+                        </div>
+                        <div class="project-info">
+                            <h3>Certified Mobile Junior Developer</h3>
+                            <p>Provider: KOMINFO</p>
+                            <p>Year: 2025</p>
+                            <p>Vocational School Graduate Academy Digital Talent Scholarship 2025</p>
+                            <div class="project-tech">
+                                <span class="tech">Certification</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Organizational Experience Section -->
+        <section id="organizational-experience" class="section">
+            <div class="container">
+                <h2 class="section-title">Organizational Experience</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Sponsorship Team</h3>
+                            <span class="company">Soedarto Cup by UNISM</span>
+                            <span class="date">2024</span>
+                            <p>Managed the sponsorship process, including proposal creation, negotiation, and follow-up collaboration with external partners.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Public Relations Coordinator</h3>
+                            <span class="company">HMJ-TI UNISM</span>
+                            <span class="date">2024 - 2025</span>
+                            <p>Coordinated organizational communication and publication management, while building external relations to strengthen the organizations image and enhance stakeholder engagement.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 Muhammad Nursandi. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+// Security script
+// Disable right-click
+document.addEventListener('contextmenu', event => event.preventDefault());
+
+// Disable common screenshot shortcuts
+document.onkeydown = function(e) {
+    // Disable F12, Ctrl+Shift+I, Ctrl+Shift+J, Ctrl+U, Print Screen
+    if (e.keyCode == 123 ||
+        (e.ctrlKey && e.shiftKey && e.keyCode == 73) ||
+        (e.ctrlKey && e.shiftKey && e.keyCode == 74) ||
+        (e.ctrlKey && e.keyCode == 85) ||
+        (e.keyCode == 44)) {
+        return false;
+    }
+};
+
+// Alternative method to disable F12 and other keys
+document.addEventListener('keydown', function(event) {
+    // F12 key
+    if (event.key === 'F12') {
+        event.preventDefault();
+        return false;
+    }
+
+    // Ctrl+Shift+I (Inspect)
+    if (event.ctrlKey && event.shiftKey && event.key === 'I') {
+        event.preventDefault();
+        return false;
+    }
+
+    // Ctrl+Shift+J (Developer Tools)
+    if (event.ctrlKey && event.shiftKey && event.key === 'J') {
+        event.preventDefault();
+        return false;
+    }
+
+    // Ctrl+U (View Source)
+    if (event.ctrlKey && event.key === 'u' || event.key === 'U') {
+        event.preventDefault();
+        return false;
+    }
+
+    // Print Screen
+    if (event.key === 'PrintScreen') {
+        event.preventDefault();
+        return false;
+    }
+});
+
+// Detect DevTools by checking console
+var devtools = {
+    open: false,
+    orientation: null
+};
+
+var threshold = 160;
+
+setInterval(function() {
+    if (window.outerHeight - window.innerHeight > threshold ||
+        window.outerWidth - window.innerWidth > threshold) {
+        if (!devtools.open) {
+            devtools.open = true;
+            // Optional: Redirect or show warning when DevTools are opened
+            // window.location.href = 'about:blank';  // Redirect to blank page
+            console.clear();  // Clear console to remove evidence
+        }
+    } else {
+        devtools.open = false;
+    }
+}, 500);
+
+// Additional method to detect dev tools by monitoring performance
+let devtoolsCheck = setInterval(() => {
+    if (/[\u2000-\u206F\u2E00-\u2E7F\\'!"#$%&()*+,.\/:;<=>?@[\]^`{|}~]/g.test(console.log.toString())) {
+        // DevTools detected
+        console.clear();
+        // Optional: Perform an action when dev tools are detected
+    }
+}, 200);
+
+// Disable drag and drop
+document.ondragstart = function() { return false; };
+document.ondrop = function() { return false; };
+
+// Additional protection against frame/iframe inspection
+if (window.top !== window.self) {
+    document.body.style.display = 'none';
+}
+
+// Dark/Light Mode Toggle
+document.addEventListener('DOMContentLoaded', function() {
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const body = document.body;
+
+    // Check for saved theme in localStorage or default to dark mode
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme === 'light-mode') {
+        body.classList.add('light-mode');
+    } else {
+        body.classList.remove('light-mode');
+    }
+
+    // Toggle theme function
+    themeToggleBtn.addEventListener('click', function() {
+        body.classList.toggle('light-mode');
+
+        // Save theme preference to localStorage
+        if (body.classList.contains('light-mode')) {
+            localStorage.setItem('theme', 'light-mode');
+        } else {
+            localStorage.setItem('theme', 'dark-mode');
+        }
+    });
+});
+
+// Load slider script dynamically for project detail pages
+document.addEventListener('DOMContentLoaded', function() {
+    // Check if we're on a project detail page
+    if (document.querySelector('.project-detail-container') || document.querySelector('.image-slider')) {
+        // Use relative path based on current location
+        var script = document.createElement('script');
+
+        // If on a page in the pages directory, use ../slider.js
+        if (window.location.pathname.includes('/pages/')) {
+            script.src = '../slider.js';
+        } else {
+            script.src = 'slider.js';
+        }
+
+        // Initialize sliders after script loads
+        script.onload = function() {
+            // Wait a bit to ensure DOM is ready
+            setTimeout(function() {
+                const sliders = document.querySelectorAll('.image-slider');
+                sliders.forEach(slider => {
+                    initializeSlider(slider);
+                });
+            }, 100);
+        };
+
+        document.head.appendChild(script);
+    }
+});
+
+document.addEventListener('DOMContentLoaded', function() {
+    // Mobile menu toggle
+    const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+    const navList = document.querySelector('.nav-list');
+
+    if (mobileMenuBtn && navList) {
+        mobileMenuBtn.addEventListener('click', function() {
+            navList.classList.toggle('active');
+            mobileMenuBtn.classList.toggle('active');
+        });
+    }
+
+    // Add smooth scrolling to navigation links
+    const navLinks = document.querySelectorAll('nav a[href^="#"]');
+    for (const link of navLinks) {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href');
+            const targetSection = document.querySelector(targetId);
+            if (targetSection) {
+                window.scrollTo({
+                    top: targetSection.offsetTop - 70, // Offset for fixed header
+                    behavior: 'smooth'
+                });
+
+                // Close mobile menu if open
+                if (navList.classList.contains('active')) {
+                    navList.classList.remove('active');
+                    mobileMenuBtn.classList.remove('active');
+                }
+            }
+        });
+    }
+
+    // Update active nav link based on scroll position
+    window.addEventListener('scroll', function() {
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('nav a');
+
+        let current = '';
+
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop;
+            const sectionHeight = section.clientHeight;
+            if (pageYOffset >= (sectionTop - 70)) {
+                current = section.getAttribute('id');
+            }
+        });
+
+        navLinks.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href') === `#${current}`) {
+                link.classList.add('active');
+            }
+        });
+    });
+});
+</script>
+</body>
+</html>

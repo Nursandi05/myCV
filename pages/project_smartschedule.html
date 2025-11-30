@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartSchedule App - Muhammad Nursandi</title>
+    <meta name="description" content="SmartSchedule App - Muhammad Nursandi">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../slider.css">
+</head>
+<body class="project-detail-page">
+    <header class="main-header">
+        <div class="container">
+            <h1 class="logo">Muhammad Nursandi</h1>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="../index.html#about">About</a></li>
+                    <li><a href="../index.html#education">Education</a></li>
+                    <li><a href="../index.html#experience">Skills</a></li>
+                    <li><a href="../index.html#projects">Projects</a></li>
+                    <li><a href="../index.html#certified-training">Certified Training</a></li>
+                    <li><a href="../index.html#organizational-experience">Org Experience</a></li>
+                </ul>
+            </nav>
+            <!-- Dark/Light Mode Toggle -->
+            <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark/light mode">
+                <span class="sun-icon">☀️</span>
+                <span class="moon-icon">🌙</span>
+            </button>
+
+            <div class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="project-detail-container">
+            <h1 class="project-title">SmartSchedule App</h1>
+
+            <div class="project-image-container">
+                <div class="image-slider">
+                    <div class="slider-container">
+                        <div class="slider-image">
+                            <img src="" alt="SmartSchedule App">
+                        </div>
+                    </div>
+                    <div class="slider-nav">
+                        <button class="slider-btn prev">❮</button>
+                        <button class="slider-btn next">❯</button>
+                    </div>
+                    <div class="slider-indicators"></div>
+                </div>
+            </div>
+
+            <div class="project-description">
+                <h2>Project Overview</h2>
+                <p>A cross-platform productivity application combining a to-do list, daily journal, and schedule reminder in one place. Built with Flutter and Firebase, SmartSchedule supports Google login, cloud synchronization, and local notifications to help users efficiently manage their daily activities.</p>
+
+                <h3>Technologies Used</h3>
+                <ul>
+                    <li>Flutter</li>
+                    <li>Firebase</li>
+                    <li>Website</li>
+                    <li>Mobile</li>
+                </ul>
+
+                <h3>Description</h3>
+                <p>SmartSchedule is a comprehensive productivity application designed to help users manage their tasks, schedule, and personal journal in a single, unified interface. The app features:</p>
+                <ul>
+                    <li><strong>To-Do List:</strong> Create and manage daily tasks with priority levels and due dates</li>
+                    <li><strong>Daily Journal:</strong> Record thoughts and activities for personal reflection</li>
+                    <li><strong>Schedule Reminders:</strong> Set and receive notifications for important events</li>
+                    <li><strong>Cross-Platform Sync:</strong> Access your data across multiple devices</li>
+                    <li><strong>Google Authentication:</strong> Secure login using Google account</li>
+                    <li><strong>Cloud Storage:</strong> Data stored securely in Firebase</li>
+                </ul>
+                <p>The application leverages Flutter for a native experience across mobile platforms and Firebase for backend services including authentication, database, and cloud functions.</p>
+
+                <div class="project-links">
+                    <a href="../index.html" class="btn">Back to Projects</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 Muhammad Nursandi. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../slider.js"></script>
+    <script>
+// Security script
+// Disable right-click
+document.addEventListener('contextmenu', event => event.preventDefault());
+
+// Disable common screenshot shortcuts
+document.onkeydown = function(e) {
+    // Disable F12, Ctrl+Shift+I, Ctrl+Shift+J, Ctrl+U, Print Screen
+    if (e.keyCode == 123 ||
+        (e.ctrlKey && e.shiftKey && e.keyCode == 73) ||
+        (e.ctrlKey && e.shiftKey && e.keyCode == 74) ||
+        (e.ctrlKey && e.keyCode == 85) ||
+        (e.keyCode == 44)) {
+        return false;
+    }
+};
+
+// Alternative method to disable F12 and other keys
+document.addEventListener('keydown', function(event) {
+    // F12 key
+    if (event.key === 'F12') {
+        event.preventDefault();
+        return false;
+    }
+
+    // Ctrl+Shift+I (Inspect)
+    if (event.ctrlKey && event.shiftKey && event.key === 'I') {
+        event.preventDefault();
+        return false;
+    }
+
+    // Ctrl+Shift+J (Developer Tools)
+    if (event.ctrlKey && event.shiftKey && event.key === 'J') {
+        event.preventDefault();
+        return false;
+    }
+
+    // Ctrl+U (View Source)
+    if (event.ctrlKey && event.key === 'u' || event.key === 'U') {
+        event.preventDefault();
+        return false;
+    }
+
+    // Print Screen
+    if (event.key === 'PrintScreen') {
+        event.preventDefault();
+        return false;
+    }
+});
+
+// Detect DevTools by checking console
+var devtools = {
+    open: false,
+    orientation: null
+};
+
+var threshold = 160;
+
+setInterval(function() {
+    if (window.outerHeight - window.innerHeight > threshold ||
+        window.outerWidth - window.innerWidth > threshold) {
+        if (!devtools.open) {
+            devtools.open = true;
+            // Optional: Redirect or show warning when DevTools are opened
+            // window.location.href = 'about:blank';  // Redirect to blank page
+            console.clear();  // Clear console to remove evidence
+        }
+    } else {
+        devtools.open = false;
+    }
+}, 500);
+
+// Additional method to detect dev tools by monitoring performance
+let devtoolsCheck = setInterval(() => {
+    if (/[\u2000-\u206F\u2E00-\u2E7F\\'!"#$%&()*+,.\/:;<=>?@[\]^`{|}~]/g.test(console.log.toString())) {
+        // DevTools detected
+        console.clear();
+        // Optional: Perform an action when dev tools are detected
+    }
+}, 200);
+
+// Disable drag and drop
+document.ondragstart = function() { return false; };
+document.ondrop = function() { return false; };
+
+// Additional protection against frame/iframe inspection
+if (window.top !== window.self) {
+    document.body.style.display = 'none';
+}
+
+// Dark/Light Mode Toggle
+document.addEventListener('DOMContentLoaded', function() {
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const body = document.body;
+
+    // Check for saved theme in localStorage or default to dark mode
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme === 'light-mode') {
+        body.classList.add('light-mode');
+    } else {
+        body.classList.remove('light-mode');
+    }
+
+    // Toggle theme function
+    themeToggleBtn.addEventListener('click', function() {
+        body.classList.toggle('light-mode');
+
+        // Save theme preference to localStorage
+        if (body.classList.contains('light-mode')) {
+            localStorage.setItem('theme', 'light-mode');
+        } else {
+            localStorage.setItem('theme', 'dark-mode');
+        }
+    });
+});
+
+// Mobile menu toggle
+document.addEventListener('DOMContentLoaded', function() {
+    const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+    const navList = document.querySelector('.nav-list');
+
+    if (mobileMenuBtn && navList) {
+        mobileMenuBtn.addEventListener('click', function() {
+            navList.classList.toggle('active');
+            mobileMenuBtn.classList.toggle('active');
+        });
+    }
+
+    // Add smooth scrolling to navigation links
+    const navLinks = document.querySelectorAll('nav a[href^="#"]');
+    for (const link of navLinks) {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href');
+            const targetSection = document.querySelector(targetId);
+            if (targetSection) {
+                window.scrollTo({
+                    top: targetSection.offsetTop - 70, // Offset for fixed header
+                    behavior: 'smooth'
+                });
+
+                // Close mobile menu if open
+                if (navList.classList.contains('active')) {
+                    navList.classList.remove('active');
+                    mobileMenuBtn.classList.remove('active');
+                }
+            }
+        });
+    }
+
+    // Update active nav link based on scroll position
+    window.addEventListener('scroll', function() {
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('nav a');
+
+        let current = '';
+
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop;
+            const sectionHeight = section.clientHeight;
+            if (pageYOffset >= (sectionTop - 70)) {
+                current = section.getAttribute('id');
+            }
+        });
+
+        navLinks.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href') === `#${current}`) {
+                link.classList.add('active');
+            }
+        });
+    });
+});
+</script>
+</body>
+</html>
